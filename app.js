@@ -5,7 +5,7 @@
   const QUESTIONS = [
     {
       id: 'legado',
-      text: '¿Qué te gustaría que tu empresa pudiera dejar en otras personas?',
+      text: '¿En qué le gustaría a tu empresa aportar a la sociedad?',
       options: [
         { value: 'oportunidad', label: 'Una oportunidad que antes no tenían' },
         { value: 'recuerdo', label: 'Un momento memorable' },
